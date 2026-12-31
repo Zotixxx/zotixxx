@@ -16,7 +16,7 @@ I'm a **Computer Science undergraduate** at Central University of Rajasthan (B.S
 
 I've built AI-powered stream-clipping pipelines, web apps, and Chrome extensions, and I'm comfortable moving from idea → prototype → shipped product.
 
-- 🤖 Built an **AI stream-to-shorts pipeline** (YouTube/Twitch → Instagram Reels, 50k+ views)
+- 🤖 Built an **AI stream-to-shorts pipeline** (YouTube/Twitch → Instagram Reels, 100k+ views)
 - ✍️ Contributed videos to **Outlier (Video Maestro project)**
 - 📚 Currently learning **Computer Networking, Cybersecurity & Data Structures**
 - 💬 Ask me about **Python, JavaScript, MERN stack, Docker & Linux**
